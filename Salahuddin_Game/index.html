@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صلاح الدين: حصار القلاع</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>صلاح الدين: حصار القلاع</h1>
+<div id="day">اليوم 1</div>
+</header>
+
+<nav id="resources">
+<span>🪙 الذهب: <b id="gold">500</b></span>
+<span>🌾 الطعام: <b id="food">200</b></span>
+<span>🪵 الخشب: <b id="wood">150</b></span>
+<span>🪨 الحجر: <b id="stone">100</b></span>
+<span>👥 السكان: <b id="population">20</b></span>
+</nav>
+
+<div class="game">
+<aside>
+<h2>البناء</h2>
+<button onclick="choose('house')">🏠 بناء منزل</button>
+<button onclick="choose('farm')">🌾 بناء مزرعة</button>
+<button onclick="choose('woodcutter')">🪓 منشرة خشب</button>
+<button onclick="choose('quarry')">⛏ محجر</button>
+<button onclick="choose('wall')">🧱 بناء سور</button>
+<button onclick="choose('tower')">🗼 برج مراقبة</button>
+
+<h2>الجيش</h2>
+<button onclick="recruit()">🛡 تدريب جندي</button>
+<button onclick="attack()">🗡 إرسال الجيش</button>
+
+<h2>اللعبة</h2>
+<button onclick="saveGame()">💾 حفظ</button>
+<button onclick="loadGame()">📂 تحميل</button>
+<button onclick="location.reload()">↻ إعادة تشغيل</button>
+
+<p id="message">اختر مبنى ثم اضغط على الخريطة.</p>
+</aside>
+
+<section>
+<h2>🏰 مملكتك</h2>
+<div id="map"></div>
+<div id="army">عدد الجنود: 0</div>
+</section>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
